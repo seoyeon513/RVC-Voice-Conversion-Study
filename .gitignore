@@ -1,0 +1,37 @@
+# Keep private datasets, model weights and generated audio out of Git.
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ogg
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+*.index
+*.npy
+*.npz
+*.zip
+*.7z
+
+# Training artifacts
+dataset/
+datasets/
+data/
+logs/
+weights/
+models/
+outputs/
+checkpoints/
+
+# Environment and credentials
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+**/.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
