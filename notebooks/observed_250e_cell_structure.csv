@@ -1,0 +1,18 @@
+cell_index,cell_type,title
+0,markdown,Applio NoUI
+1,markdown,Install Applio
+2,code,Mount Google Drive
+3,code,Setup runtime environment
+4,markdown,Infer
+5,code,Sync with Google Drive
+6,code,Download model
+7,code,Run Inference
+8,code,Enable post-processing effects for inference
+9,markdown,Train
+10,code,Setup model parameters
+11,code,Preprocess Dataset
+12,code,Extract Features
+13,code,Generate index file
+14,code,Start Training
+15,code,Download Pretraineds
+16,code,Export model
