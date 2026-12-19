@@ -95,3 +95,7 @@ AI 커버 음원을 듣다가 음성 변환 기술이 어떻게 작동하는지 
 - [Configuration validation script](code/validate_config.py)
 
 Run from the repository root: `python code/analyze_dataset.py` and `python code/validate_config.py`. These are AI-assisted post-experiment utilities, not original RVC training code.
+
+## Colab code workflow
+
+[Open the reconstructed Colab notebook](notebooks/colab_workflow.ipynb) — AI-assisted code organized from Drive mounting to inference, using recorded settings and upstream Applio. Not the original notebook; requires upstream environment setup and authorized audio. Not runtime-tested.
