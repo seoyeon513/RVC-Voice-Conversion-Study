@@ -1,44 +1,5 @@
 # RVC Voice Conversion Study
 
-2025년 11~12월, 직접 준비한 음성 데이터를 Google Drive에 저장하고 Google Colab에서 기존 오픈소스 Applio/RVC를 활용해 음성 변환 모델을 학습했다. 학습한 모델을 다시 불러와 새로운 입력 음성을 변환하고 결과를 비교했다.
-
-## 전체 실험 흐름
-
-```mermaid
-flowchart TD
- subgraph A[1. Environment Setup]
- A1[Mount Google Drive] --> A2[Setup Colab and Applio]
- end
- subgraph B[2. Model Training]
- B1[Drive dataset] --> B2[Preprocess Dataset]
- B2 --> B3[Extract Features]
- B3 --> B4[Generate index]
- B4 --> B5[Train model with pretrained resources]
- B5 --> B6[Export weights and index]
- end
- subgraph C[3. Inference and Evaluation]
- C1[Load trained model and index] --> C3[Run inference]
- C2[New input audio] --> C3
- C3 --> C4[Output audio and listening comparison]
- end
- A2 --> B1
- B6 --> C1
-```
-
-| 단계 | 직접 수행한 작업 | 산출물 |
-|---|---|---|
-| 환경 구축 | Drive 연동, Colab 실행 환경 구성 | 실행 환경 |
-| 모델 학습 | 데이터 준비, 전처리, 특징 추출, 학습 설정 및 실행 | 100/200/250 epoch 모델, 인덱스 |
-| 추론 | 학습 모델 불러오기, 입력 음성 변환, 비교 청취 | 변환 음성 및 관찰 기록 |
-
-[코드 노트북](notebooks/colab_workflow.ipynb) · [원본 노트북 구성](notebooks/notebook-guide.md) · [실험 결과](results/README.md)
-
-코드 노트북은 기존 도구를 사용하는 AI 보조 재구성본이며 실행 검증되지 않았다. 원본 음성, 모델 가중치 및 제3자 노트북 전체는 공개하지 않는다.
-
-<details>
-<summary>상세 실험 기록 및 저장소 자료</summary>
-
-
 **AI 음성 변환 개인 프로젝트 | 2025년 11월 말–12월 (약 한 달)**
 
 Google Colab · Applio NoUI · RVC · Python
@@ -138,6 +99,3 @@ Run from the repository root: `python code/analyze_dataset.py` and `python code/
 ## Colab code workflow
 
 [Open the reconstructed Colab notebook](notebooks/colab_workflow.ipynb) — AI-assisted code organized from Drive mounting to inference, using recorded settings and upstream Applio. Not the original notebook; requires upstream environment setup and authorized audio. Not runtime-tested.
-
-
-</details>
