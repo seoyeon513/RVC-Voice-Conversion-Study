@@ -60,6 +60,9 @@ AI 커버 음원을 듣다가 음성 변환 기술이 어떻게 작동하는지 
 
 ## Repository
 
+- [code/README.md](code/README.md): 원본 프로젝트 출처 및 코드 구성
+- [models/README.md](models/README.md): 세 학습 모델의 파일 크기와 산출물 기록
+
 - [dataset/README.md](dataset/README.md): 데이터셋의 구성, 준비 경험, 메타데이터와 공개 범위
 - [notebooks/notebook-guide.md](notebooks/notebook-guide.md): 실제 Applio NoUI 노트북의 구성 및 본인 기여 범위
 - [docs/experiment-log.md](docs/experiment-log.md): 원본 화면에서 확인한 실험 설정, 결과 및 한계
