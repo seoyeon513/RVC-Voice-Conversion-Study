@@ -1,0 +1,16 @@
+{
+  "total_epoch": 250,
+  "batch_size": 8,
+  "sample_rate": "40k",
+  "cut_preprocess": "Automatic",
+  "chunk_len": 3,
+  "overlap_len": 0.3,
+  "f0_method": "rmvpe",
+  "include_mutes": 2,
+  "embedder_model": "contentvec",
+  "index_algorithm": "Auto",
+  "pretrained": true,
+  "vocoder": "HiFi-GAN",
+  "save_every_epoch": 10,
+  "post_process": false
+}
