@@ -60,6 +60,8 @@ AI 커버 음원을 듣다가 음성 변환 기술이 어떻게 작동하는지 
 
 ## Repository
 
+- [dataset/README.md](dataset/README.md): 데이터셋의 구성, 준비 경험, 메타데이터와 공개 범위
+- [notebooks/notebook-guide.md](notebooks/notebook-guide.md): 실제 Applio NoUI 노트북의 구성 및 본인 기여 범위
 - [docs/experiment-log.md](docs/experiment-log.md): 원본 화면에서 확인한 실험 설정, 결과 및 한계
 - [notebooks/experiment-review.ipynb](notebooks/experiment-review.ipynb): 실험 메타데이터 비교용 Jupyter 노트북 (학습·추론 코드는 아님)
 - [.gitignore](.gitignore): 원본 음성, 가중치 및 민감한 실행 산출물 제외 규칙
