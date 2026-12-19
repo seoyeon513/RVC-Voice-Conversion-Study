@@ -81,3 +81,8 @@ AI 커버 음원을 듣다가 음성 변환 기술이 어떻게 작동하는지 
 - [Applio](https://github.com/iahispano/Applio), [RVC](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI): 활용한 오픈소스 도구 및 기반 기술
 - 직접 진행한 작업: 자료 탐색, 데이터 편집, 도구 활용, 학습·추론 실험, 비교 청취 및 산출물 관리
 - 당시 실험하면서 남긴 자료와 기억을 바탕으로 작성했으며, 문서 정리에는 AI의 도움을 받았다. 기존 학습 노트북을 활용한 프로젝트로, RVC 알고리즘이나 원본 학습 코드를 직접 개발한 것은 아니다.
+
+
+## 실제 학습 산출물 분석
+
+[설정 및 데이터 전처리 기록](docs/source-artifacts.md) — 35개 원본 번호, 128개 음성 조각, 4분 48초 데이터와 실제 모델 설정값.
