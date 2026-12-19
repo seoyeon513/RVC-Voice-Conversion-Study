@@ -86,3 +86,12 @@ AI 커버 음원을 듣다가 음성 변환 기술이 어떻게 작동하는지 
 ## 실제 학습 산출물 분석
 
 [설정 및 데이터 전처리 기록](docs/source-artifacts.md) — 35개 원본 번호, 128개 음성 조각, 4분 48초 데이터와 실제 모델 설정값.
+
+## Workflow & local analysis
+
+- [Architecture](docs/architecture.md)
+- [Colab workflow map](notebooks/workflow.md)
+- [Dataset analysis script](code/analyze_dataset.py)
+- [Configuration validation script](code/validate_config.py)
+
+Run from the repository root: `python code/analyze_dataset.py` and `python code/validate_config.py`. These are AI-assisted post-experiment utilities, not original RVC training code.
