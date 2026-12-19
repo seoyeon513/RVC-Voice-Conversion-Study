@@ -12,5 +12,8 @@
   "pretrained": true,
   "vocoder": "HiFi-GAN",
   "save_every_epoch": 50,
-  "post_process": false
+  "post_process": false,
+  "process_effects": true,
+  "noise_reduction": true,
+  "normalization_mode": "none"
 }
