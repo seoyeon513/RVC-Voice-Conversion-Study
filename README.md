@@ -60,6 +60,8 @@ AI 커버 음원을 듣다가 음성 변환 기술이 어떻게 작동하는지 
 
 ## Repository
 
+- [results/README.md](results/README.md): 실제 실행 화면 3장의 익명화된 기록 및 프로젝트 구조도
+
 - [models/training_runs.csv](models/training_runs.csv): 기존 실험에서 확인한 모델별 수치 데이터
 - [code/compare_runs.py](code/compare_runs.py): CSV를 읽고 학습 step을 비교하는 Python 시각화 코드 (문서 정리 단계에서 AI 도움으로 추가, 원본 학습 코드는 아님)
 
