@@ -1,55 +1,23 @@
-# Execution evidence
+# 첫 모델 학습과 음성 변환
 
-2025년 12월 18~19일 당시 실행 화면 3장을 바탕으로 정리한 기록이다. 아래는 원본 이미지가 아닌 식별 정보를 제외한 전사 및 요약이다.
+2025년 12월 18일 밤부터 19일 새벽까지 직접 캡처한 화면이다. 모델명과 입력 파일 경로는 가렸다.
 
-## 01. Training completed
+## 1. 첫 학습 완료
 
-```text
-Training has been successfully completed with 100 epoch, 2000 steps and 22.586 loss gen.
-Lowest generator loss: 18.005 at epoch 85, step 1699
-```
+처음으로 **100 epoch, 2,000 step**까지 학습을 마쳤을 때 찍어 둔 화면이다.
 
-학습 완료 후 모델 저장 메시지가 표시되었다. 이어 multiprocessing resource_tracker 관련 경고가 표시되었으며 원인은 확인하지 않았다.
+![Colab 학습 완료 로그와 모델 저장 메시지](training.png)
 
-## 02. Generated artifacts
+최종 generator loss는 22.586이었다. 가장 낮은 값은 85 epoch의 1,699 step에서 기록한 18.005였다. 저장 메시지 뒤에 나온 `resource_tracker` 경고의 원인은 확인하지 못했다.
 
-```text
-run_01/ (익명화한 예시 이름)
-├── eval/
-├── extracted/
-├── f0/
-├── f0_voiced/
-├── sliced_audios/
-├── sliced_audios_16k/
-├── config.json
-├── filelist.txt
-├── model_info.json
-├── G_*.pth
-├── D_*.pth
-├── model_100e_2000s.pth
-└── model.index
-```
+## 2. Google Drive에서 모델 확인
 
-Drive 화면에서 확인한 구성이다. 파일 내용이나 정상 동작을 재검증하지 않았다.
+학습이 끝난 뒤 Drive에서 파란색으로 선택한 `100e_2000s.pth` 가중치 파일과 그 아래의 `.index` 파일을 확인했다.
 
-## 03. Inference completed
+<img src="model-files.png" width="340" alt="Google Drive에 저장된 전처리 폴더, 설정 파일, 모델 가중치와 인덱스">
 
-```text
-Using HiFi-GAN vocoder
-Conversion completed at '/content/output.wav' in 23.95 seconds.
-```
+## 3. 음성 변환 완료
 
-출력 플레이어 길이: 3분 19초. 표시된 embedder: ContentVec. 사용 모델 버전은 확인되지 않았다.
+![HiFi-GAN 변환 완료 메시지와 출력 오디오 플레이어](inference.png)
 
-## Project workflow
-
-```mermaid
-flowchart TD
- A[Audio dataset: 35 WAV files] --> B[Data preparation]
- B --> C[Feature extraction]
- C --> D[Model training]
- D --> E[Saved artifacts]
- E --> F[Inference and listening comparison]
-```
-
-원본 음성, 가중치, 개인 경로 및 공유 링크는 포함하지 않는다.
+변환에는 **23.95초**가 걸렸고 결과 음성은 **3분 19초**였다. 이 화면에는 사용한 모델 버전이 표시되지 않았다.
