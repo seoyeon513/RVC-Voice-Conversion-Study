@@ -1,0 +1,62 @@
+[
+  {
+    "epoch": 100,
+    "step": 2000,
+    "sr": 40000,
+    "version": "v2",
+    "creation_date": "2025-12-18T14:40:22.273691",
+    "dataset_length": "00:04:48",
+    "embedder_model": "contentvec",
+    "speakers_id": 1,
+    "vocoder": "HiFi-GAN",
+    "weights": {
+      "bytes": 55230049,
+      "sha256": "3385ea0ba8297ebe7904a7df581ae670bb380a61f235912d12fe5157f89247ea"
+    },
+    "index": {
+      "bytes": 41469259,
+      "sha256": "f3df515abbb9584b511ca9fae177bc293f309992c12b5c545434006846d87a89"
+    },
+    "zip_bytes": 89610684
+  },
+  {
+    "epoch": 200,
+    "step": 3200,
+    "sr": 40000,
+    "version": "v2",
+    "creation_date": "2025-12-21T04:37:14.576228",
+    "dataset_length": "00:04:48",
+    "embedder_model": "contentvec",
+    "speakers_id": 1,
+    "vocoder": "HiFi-GAN",
+    "weights": {
+      "bytes": 55231039,
+      "sha256": "2801fa2c0081b5f5dc1c0b1a1a8da5dcad98188d5d64d4316044a3461b38911d"
+    },
+    "index": {
+      "bytes": 41469259,
+      "sha256": "a2cbadb0b076262fc2e8349859967b95775dcddf2d0c96ce6a9c6e2faf66fadd"
+    },
+    "zip_bytes": 89608131
+  },
+  {
+    "epoch": 250,
+    "step": 4750,
+    "sr": 40000,
+    "version": "v2",
+    "creation_date": "2025-12-22T02:21:37.239223",
+    "dataset_length": "00:04:48",
+    "embedder_model": "contentvec",
+    "speakers_id": 1,
+    "vocoder": "HiFi-GAN",
+    "weights": {
+      "bytes": 55231039,
+      "sha256": "43644abc8fb6b30416dc55b0a0db512b4e5e247a4dc8b094043d80707ea0d0a4"
+    },
+    "index": {
+      "bytes": 42476419,
+      "sha256": "d01fe2343dc2a0572f8b120e52d9fdd7aa1e03e74f1f7dad1c8be8a5d6c834d4"
+    },
+    "zip_bytes": 90482817
+  }
+]
